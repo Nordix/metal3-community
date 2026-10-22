@@ -12,5 +12,6 @@ policies for the project:
 * [Developer Certificate of Origin](DCO)
 * [License](LICENSE)
 * [Maintainers Guide](maintainers/README.md)
+* [Release & Signal Teams](RELEASE_AND_SIGNAL_TEAMS.md)
 * [Project Roadmap](ROADMAP.md)
 * [Project Adopters](ADOPTERS.md)
