@@ -42,10 +42,12 @@ The process of becoming a security team member is:
 1. Nominated by a security team member and by an Metal3 Org Admin.
 1. Shadowing an existing security team member
 
-## CI Team
+## Infra owners
 
-The CI team works to keep the CI infrastructure up and running. Please contact
-CI team at `metal3-ci@googlegroups.com`.
+The Infra owners are the maintainers who have elevated access to the
+infrastructure that powers the Metal3 CI. They keep the CI infrastructure up
+and running. Please contact the Infra owners at `metal3-ci@googlegroups.com`.
+Infra owners must join the `metal3-ci` Google group.
 
 * Responsibilities:
 
@@ -55,41 +57,30 @@ CI team at `metal3-ci@googlegroups.com`.
 
 * Qualifications:
 
-   * Must be a Metal3 Org member
-   * A basic understanding of how the CI system works
+   * Must be a Metal3 maintainer
+   * A good understanding of the Metal3 CI infrastructure
 
 * Privileges:
 
-   * Privileged access rights to configuring CI infrastructure is available
-   to a small subset of people currently. The process definition of becoming a
-   CI Team member is still work in progress.
+   * Privileged access rights to configuring CI infrastructure.
 
-## Release Team
+## Release & Signal Team
 
 The Release team is responsible for releasing minor and patch releases from
 different repositories in Metal3. Please contact Release team at
 `metal3-release@googlegroups.com`.
 
-* Responsibilities:
+The CI signal team is part of the same team. It monitors the state of the CI
+continuously, reports CI issues to the relevant maintainers and contributors,
+and helps find people who can fix them. CI signal team members have no elevated
+access to the CI infrastructure; they work together with the Infra owners, who
+help when a change needs elevated access. Both the CI signal team members and
+the Infra owners must join the `metal3-ci` Google group
+(`metal3-ci@googlegroups.com`).
 
-   * Making sure the repositories are ready to be released
-   * Performing minor and patch releases
-   * Communicate the releases to the community
-
-* Qualifications:
-
-   * Must be a Metal3 Org member
-   * A proper understanding of release process of different Metal3 repositories
-
-* Privileges:
-
-   * Release team requires elevated access to Metal3 Github organization through
-   the `metal3_release_team` Github team.
-
-The process of becoming a release team member is:
-
-1. Nominated by a community member and seconded by an Metal3 Org Admin
-1. Shadowing an existing release team member
+The responsibilities, permissions, team selection and time commitment of the
+Release team and the CI signal team are described in
+[RELEASE_AND_SIGNAL_TEAMS.md](RELEASE_AND_SIGNAL_TEAMS.md).
 
 ## Maintainers
 
